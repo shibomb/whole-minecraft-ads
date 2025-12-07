@@ -1,0 +1,15 @@
+name: Adsmanager
+version: '1.0-SNAPSHOT'
+main: xyz.shibomb.adsmanager.Adsmanager
+api-version: '1.20'
+description: A flexible ad serving plugin for PaperMC.
+authors: [ Antigravity ]
+commands:
+  adsmanager:
+    description: Main command for Adsmanager
+    usage: /adsmanager <reload|show>
+    aliases: [adserver, wholeadserver]
+permissions:
+  wholeadserver.admin:
+    description: Allows reloading the config.
+    default: op

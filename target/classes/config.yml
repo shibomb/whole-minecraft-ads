@@ -1,0 +1,41 @@
+# トリガー設定
+triggers:
+  login: true
+  bed_enter: true
+  world_change: true
+  death: true
+  # 定期配信の間隔（秒）。0で無効。
+  interval: 20
+
+# 広告リスト
+# type: CHAT, TITLE, ACTIONBAR, BOSSBAR
+# content: メッセージ内容 (MiniMessage形式)
+# duration: 表示時間（秒） - TITLEとBOSSBARのみ有効
+# 複数の広告が同一トリガーにマッチする場合、その中からランダムで1つが選ばれて表示されます。
+# *_SUB トリガー (例: LOGIN_SUB) を使うと、メインのトリガーと同時に追加で広告を表示できます。
+ads:
+  - id: "welcome"
+    triggers: ["LOGIN", "WORLD_CHANGE"]
+    type: "TITLE"
+    content: "<gradient:gold:yellow>Welcome!</gradient>"
+    subtitle: "Show us your super play!"
+    duration: 5
+  - id: "youtube"
+    triggers: ["LOGIN_SUB", "WORLD_CHANGE_SUB", "INTERVAL"]
+    type: "CHAT"
+    content: "<blue>[INFO]</blue> <white>Watch our youtube live streams: <underlined><click:open_url:'https://www.youtube.com/@shibomb_official/streams'>https://www.youtube.com/@shibomb_official/streams</click></underlined>"
+  - id: "never_forget"
+    triggers: ["INTERVAL", "DEATH"]
+    type: "ACTIONBAR"
+    content: "<gold>Never forget that you are a performer in cinema!</gold>"
+  - id: "all_kinds_of_ways_to_live"
+    triggers: ["INTERVAL", "DEATH"]
+    type: "ACTIONBAR"
+    content: "<gold>There are all kinds of ways to live, right?</gold>"
+  - id: "subscribe"
+    triggers: ["BED_ENTER"]
+    type: "BOSSBAR"
+    content: "<red>Subscribe our youtube channel!</red>"
+    duration: 10
+    color: "RED"
+    style: "SOLID"
