@@ -5,7 +5,7 @@ triggers:
   world_change: true
   death: true
   # 定期配信の間隔（秒）。0で無効。
-  interval: 20
+  interval: 600
 
 # 広告リスト
 # type: CHAT, TITLE, ACTIONBAR, BOSSBAR

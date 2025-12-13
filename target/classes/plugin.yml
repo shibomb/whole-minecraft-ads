@@ -1,5 +1,5 @@
 name: Adsmanager
-version: '1.0-SNAPSHOT'
+version: '1.0.0'
 main: xyz.shibomb.adsmanager.Adsmanager
 api-version: '1.20'
 description: A flexible ad serving plugin for PaperMC.
